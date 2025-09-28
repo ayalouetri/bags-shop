@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CRA base reset preserved as needed */
+body {
+  margin: 0;
+}
